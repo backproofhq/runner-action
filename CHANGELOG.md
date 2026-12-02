@@ -4,6 +4,8 @@ All notable changes to the Backproof Runner action are documented here. The proj
 
 ## Unreleased
 
+## 1.0.0 - 2026-12-02
+
 ### Added
 
 - A composite action that runs due Backproof backup tests on a GitHub-hosted runner with `backproofhq/runner:latest run --once`.
